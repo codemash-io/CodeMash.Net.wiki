@@ -14,6 +14,10 @@
        &nbsp;&nbsp;&nbsp;2.1.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Database)  
        &nbsp;&nbsp;&nbsp;2.1.2. [Insert](https://github.com/codemash-io/CodeMash.Net/wiki/Insert-to-Database)  
     2.2. [Membership](https://github.com/codemash-io/CodeMash.Net/wiki/Membership)  
+       &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Membership)  
+       &nbsp;&nbsp;&nbsp;2.2.2. [User Registration](https://github.com/codemash-io/CodeMash.Net/wiki/User-Registration)  
+       &nbsp;&nbsp;&nbsp;2.2.3. [Authentication](https://github.com/codemash-io/CodeMash.Net/wiki/Authentication)  
+       &nbsp;&nbsp;&nbsp;2.2.4. [User Management](https://github.com/codemash-io/CodeMash.Net/wiki/User-Management)  
     2.3. [Files Service](https://github.com/codemash-io/CodeMash.Net/wiki/Files)  
 
 3. Other Services  
