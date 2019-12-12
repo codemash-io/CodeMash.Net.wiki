@@ -1,5 +1,3 @@
-# CodeMash
-
 CodeMash is a vital toolset for each developer who wants to achive daily development tasks in a rapid way. CodeMash provides many common back-end services for you so you can focus on your front-end. Services such as database, email and push notifications, authentication, file storage and others are already implemented and can be easily accessed through CodeMash dashboard or through API. More about CodeMash - http://codemash.io.
 
 ### Getting Started
