@@ -4,9 +4,9 @@ You can either register or invite user using our built-in CodeMash authenticatio
 
 #### Request
 
-| Route | Method | Description |  
-| :--- | :--- | :--- |  
-| /v1/membership/users/register | POST | Create user account for particular project. |  
+| Route | Request Class | Method | Description |  
+| :--- | :--- | :--- | :--- |  
+| /v1/membership/users/register | RegisterUserRequest | POST | Create user account for particular project. |  
 
 #### Example
 
@@ -34,9 +34,9 @@ There are some settings for user registration inside your dashboard under sectio
 
 #### Request
 
-| Route | Method | Description |  
-| :--- | :--- | :--- |  
-| /v1/membership/users/invite| POST | Invite user to particular project. |  
+| Route | Request Class | Method | Description |  
+| :--- | :--- | :--- | :--- |  
+| /v1/membership/users/invite | InviteUserRequest| POST | Invite user to particular project. | 
 
 #### Example
 
