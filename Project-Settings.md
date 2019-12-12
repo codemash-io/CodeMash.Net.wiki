@@ -1,10 +1,10 @@
 ### Get Project Settings  
 
-Gets your project settings.
+#### Request
 
-```
-GET /{version}/projects/{projectId}
-```
+| Route | Method | Description |  
+| :--- | :--- | :--- |  
+| /{version}/projects/{projectId} | GET | Gets your project settings. |  
 
 #### Example
 
