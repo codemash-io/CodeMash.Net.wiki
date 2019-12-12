@@ -32,7 +32,7 @@
     2.7. [Code Service](https://github.com/codemash-io/CodeMash.Net/wiki/Code-Service)  
        &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Code-Service-|-Connect)  
        &nbsp;&nbsp;&nbsp;2.2.2. [Functions](https://github.com/codemash-io/CodeMash.Net/wiki/Code-Service-|-Functions)  
-    2.8. [Logs](https://github.com/codemash-io/CodeMash.Net/wiki/Logs)  
+    2.8. [Logs](https://github.com/codemash-io/CodeMash.Net/wiki/Logs-Service)  
        &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Logs-Service-|-Connect)  
        &nbsp;&nbsp;&nbsp;2.2.2. [Logs Management](https://github.com/codemash-io/CodeMash.Net/wiki/Logs-Service-|-Logs-Management)
 
