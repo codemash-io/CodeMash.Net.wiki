@@ -26,7 +26,7 @@
     2.5. [Push Notifications](https://github.com/codemash-io/CodeMash.Net/wiki/Push-Notifications)  
        &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Push-Notifications)  
        &nbsp;&nbsp;&nbsp;2.2.1. [Devices](https://github.com/codemash-io/CodeMash.Net/wiki/Push-Notification-Devices)  
-       &nbsp;&nbsp;&nbsp;2.2.1. [Notifications](https://github.com/codemash-io/CodeMash.Net/wiki/Push-Notification-Management)  
+       &nbsp;&nbsp;&nbsp;2.2.1. [Notifications](https://github.com/codemash-io/CodeMash.Net/wiki/Push-Notifications-|-Notifications)  
        &nbsp;&nbsp;&nbsp;2.2.1. [Templates](https://github.com/codemash-io/CodeMash.Net/wiki/Push-Notification-Templates)  
     2.6. [Scheduler](https://github.com/codemash-io/CodeMash.Net/wiki/Scheduler)   
     2.7. [Code Service](https://github.com/codemash-io/CodeMash.Net/wiki/Code-Service)  
