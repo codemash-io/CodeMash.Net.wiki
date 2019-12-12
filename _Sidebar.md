@@ -8,3 +8,8 @@
     1.1. [Register at CodeMash](https://github.com/codemash-io/CodeMash.Net/wiki/Register-at-CodeMash)  
     1.2. [Install CodeMash](https://github.com/codemash-io/CodeMash.Net/wiki/Install-CodeMash)  
     1.3. [Set up API keys](https://github.com/codemash-io/CodeMash.Net/wiki/Set-up-API-keys)  
+
+2. Microservices  
+    2.1. [Database](https://github.com/codemash-io/CodeMash.Net/wiki/Database)  
+    2.2. [Membership](https://github.com/codemash-io/CodeMash.Net/wiki/Membership)  
+    2.3. [Files Service](https://github.com/codemash-io/CodeMash.Net/wiki/Files)  
