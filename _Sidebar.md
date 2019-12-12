@@ -12,5 +12,6 @@
 2. Microservices  
     2.1. [Database](https://github.com/codemash-io/CodeMash.Net/wiki/Database)  
        &nbsp;&nbsp;&nbsp;2.1.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Database)  
+       &nbsp;&nbsp;&nbsp;2.1.2. [Insert](https://github.com/codemash-io/CodeMash.Net/wiki/Insert-to-Database)  
     2.2. [Membership](https://github.com/codemash-io/CodeMash.Net/wiki/Membership)  
     2.3. [Files Service](https://github.com/codemash-io/CodeMash.Net/wiki/Files)  
