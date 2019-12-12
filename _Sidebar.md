@@ -22,6 +22,7 @@
        &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Files-Service)  
     2.4. [Email Notifications](https://github.com/codemash-io/CodeMash.Net/wiki/Email-Notifications)  
        &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Email-Notifications)  
+       &nbsp;&nbsp;&nbsp;2.2.1. [Emails](https://github.com/codemash-io/CodeMash.Net/wiki/Emails)  
     2.5. [Push Notifications](https://github.com/codemash-io/CodeMash.Net/wiki/Push-Notifications)  
        &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Push-Notifications)  
     2.6. [Scheduler](https://github.com/codemash-io/CodeMash.Net/wiki/Scheduler)   
