@@ -15,3 +15,6 @@
        &nbsp;&nbsp;&nbsp;2.1.2. [Insert](https://github.com/codemash-io/CodeMash.Net/wiki/Insert-to-Database)  
     2.2. [Membership](https://github.com/codemash-io/CodeMash.Net/wiki/Membership)  
     2.3. [Files Service](https://github.com/codemash-io/CodeMash.Net/wiki/Files)  
+
+3. Other Services  
+  3.1. [Project Settings](https://github.com/codemash-io/CodeMash.Net/wiki/Project-Settings)
