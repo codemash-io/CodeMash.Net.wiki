@@ -14,9 +14,7 @@ The following links explore the usage of Membership service:
 1. [Connect](https://github.com/codemash-io/CodeMash.Net/blob/master/docs/1.%20Connecting%20to%20database.md)
 1. [User Registration](https://github.com/codemash-io/CodeMash.Net/blob/master/docs/1.%20Connecting%20to%20database.md)
 2. [Authentication](https://github.com/codemash-io/CodeMash.Net/blob/master/docs/1.%20Connecting%20to%20database.md)
-3. [User Management](https://github.com/codemash-io/CodeMash.Net/blob/master/docs/1.2.%20InsertOne.md)
-3.1. [Paging and Sorting](https://github.com/codemash-io/CodeMash.Net/blob/master/docs/1.6.%20Sorting%20And%20Paging.md)  
-3.2. [Projections](https://github.com/codemash-io/CodeMash.Net/blob/master/docs/1.7.%20Projection.md)   
+3. [User Management](https://github.com/codemash-io/CodeMash.Net/blob/master/docs/1.2.%20InsertOne.md) 
 
 #### Example
 
