@@ -1,4 +1,4 @@
-# Step 3: Set up API keys
+## Step 3: Set up API keys
 
 To make calls to our servers and access your resources you will need 2 keys - project ID and a secret key. 
 
