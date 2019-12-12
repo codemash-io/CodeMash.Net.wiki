@@ -4,7 +4,7 @@ Users can be authenticated using our built-in CodeMash authentication (using cre
 
 #### Request
 
-| Route | Class Name | Method | Description |  
+| Route | Request Class | Method | Description |  
 | :--- | :--- | :--- | :--- |  
 | /auth/credentials | Authenticate | POST | Authenticate user using credentials authentication. |  
 
