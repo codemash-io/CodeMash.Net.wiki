@@ -1,6 +1,6 @@
 ***
 
-- [About CodeMash](https://github.com/codemash-io/CodeMash.Net/wiki/About-CodeMash)
+- [About CodeMash](https://github.com/codemash-io/CodeMash.Net/wiki/Home)
 
 ***
 
