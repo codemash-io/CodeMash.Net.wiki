@@ -19,6 +19,17 @@
        &nbsp;&nbsp;&nbsp;2.2.3. [Authentication](https://github.com/codemash-io/CodeMash.Net/wiki/Authentication)  
        &nbsp;&nbsp;&nbsp;2.2.4. [User Management](https://github.com/codemash-io/CodeMash.Net/wiki/User-Management)  
     2.3. [Files Service](https://github.com/codemash-io/CodeMash.Net/wiki/Files)  
+       &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Files-Service)  
+    2.4. [Email Notifications](https://github.com/codemash-io/CodeMash.Net/wiki/Email-Notifications)  
+       &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Email-Notifications)  
+    2.5. [Push Notifications](https://github.com/codemash-io/CodeMash.Net/wiki/Push-Notifications)  
+       &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Push-Notifications)  
+    2.6. [Scheduler](https://github.com/codemash-io/CodeMash.Net/wiki/Scheduler)   
+    2.7. [Code Service](https://github.com/codemash-io/CodeMash.Net/wiki/Code-Service)  
+       &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Code-Service)  
+    2.8. [Logs](https://github.com/codemash-io/CodeMash.Net/wiki/Logs)  
+       &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Logs-Service)  
+       &nbsp;&nbsp;&nbsp;2.2.2. [Logs Management](https://github.com/codemash-io/CodeMash.Net/wiki/Logs-Management)
 
 3. Other Services  
   3.1. [Project Settings](https://github.com/codemash-io/CodeMash.Net/wiki/Project-Settings)
