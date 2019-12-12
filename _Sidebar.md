@@ -27,6 +27,7 @@
     2.6. [Scheduler](https://github.com/codemash-io/CodeMash.Net/wiki/Scheduler)   
     2.7. [Code Service](https://github.com/codemash-io/CodeMash.Net/wiki/Code-Service)  
        &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Code-Service)  
+       &nbsp;&nbsp;&nbsp;2.2.2. [Functions](https://github.com/codemash-io/CodeMash.Net/wiki/Functions)  
     2.8. [Logs](https://github.com/codemash-io/CodeMash.Net/wiki/Logs)  
        &nbsp;&nbsp;&nbsp;2.2.1. [Connect](https://github.com/codemash-io/CodeMash.Net/wiki/Connect-to-Logs-Service)  
        &nbsp;&nbsp;&nbsp;2.2.2. [Logs Management](https://github.com/codemash-io/CodeMash.Net/wiki/Logs-Management)
