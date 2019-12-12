@@ -37,4 +37,5 @@
        &nbsp;&nbsp;&nbsp;2.2.2. [Logs Management](https://github.com/codemash-io/CodeMash.Net/wiki/Logs-Service-|-Logs-Management)
 
 3. Other Services  
-  3.1. [Project Settings](https://github.com/codemash-io/CodeMash.Net/wiki/Project-Settings)
+  3.1. [Project Settings](https://github.com/codemash-io/CodeMash.Net/wiki/Project-Settings)  
+  3.2. [Tokens Binding](https://github.com/codemash-io/CodeMash.Net/wiki/Tokens-Binding)
