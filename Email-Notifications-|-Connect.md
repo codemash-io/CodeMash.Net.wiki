@@ -11,7 +11,7 @@ var apiKey = "{YOUR_SECRET_KEY}";
 var client = new CodeMashClient(apiKey, projectId);
 ```
 
-### 2. Initialize logs service
+### 2. Initialize email service
 
 After you have created the client you can initialize email service.
 
