@@ -37,7 +37,7 @@ var emailService = new CodeMashEmailService(client);
 
 var response = emailService.DeleteEmailAsync(new DeleteEmailRequest
 {
-    Id = "EmailId"
+    Id = "{EMAIL_ID}"
 });
 ```
 
